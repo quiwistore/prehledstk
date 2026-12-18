@@ -22,3 +22,8 @@ Receta aplicada (un solo cambio):
 4. Ficha: acciones internas arriba (calculadora, cercanas, qué llevar); contacto y navegación en "Kontakt a cesta"; sin iframe de Maps;
    schema AutomotiveBusiness (antes AutoRepair); se sacaron de fichas y ciudades los precios y tiempos sin fuente.
 5. Sitemap con fecha fija; favicon completo.
+
+Inspección de URLs (18/12):
+- /stanice/stk-32-46-kladno-svermov/: "Crawled - currently not indexed", último rastreo 18/07/2026.
+- /cena-stk/: "Crawled - currently not indexed", último rastreo 01/08/2026.
+=> Google desindexó y casi no vuelve a rastrear. Riesgo: la guía /cena-stk/ sigue con rangos de precio sin fuente (no se tocó).
