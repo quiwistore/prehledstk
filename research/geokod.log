@@ -1,0 +1,401 @@
+stk-31-00-praha-4 adresa Türkova 1001/9, Chodov, 14900 Praha 4
+stk-31-02-praha-9 adresa Spojovací 783/41, Vysočany, 19000 Praha 9
+stk-31-03-praha-10 adresa U vozovny 590/6, Malešice, 10800 Praha 10
+stk-31-04-praha-5 adresa Plzeňská 290/215b, Motol, 15000 Praha 5
+stk-31-05-praha-10 adresa Průběžná 2397/76, Strašnice, 10000 Praha 10
+stk-31-06-praha-5 obec Praha 5
+stk-31-07-praha-4 obec Praha 4
+stk-31-08-praha-6 adresa Radimova 2327/39, Břevnov, 16900 Praha 6
+stk-31-09-praha-9 adresa Chlumecká 765/6, Černý Most, 19800 Praha 9
+stk-31-10-praha-3 adresa Osiková 2688/2, Žižkov, 13000 Praha 3
+stk-31-12-praha-15 obec Praha 15
+stk-31-13-praha-bechovice adresa Podnikatelská I 652, Běchovice, 19011 Praha 9
+stk-31-14-praha-10 adresa Nad Vršovskou horou 88/4, Michle, 10100 Praha 10
+stk-31-15-praha-9 adresa Na výběžku 688/11, Vysočany, 19000 Praha 9
+stk-31-16-praha-8 adresa Bešťákova 567/3, Střížkov, 18200 Praha 8
+stk-31-17-praha-9 adresa Prosecká 817/82, Prosek, 19000 Praha 9
+stk-31-18-praha-10 adresa Přípotoční 300/12, Vršovice, 10100 Praha 10
+stk-31-19-praha-5 adresa Výpadová 1559, Radotín, 15300 Praha 5
+stk-31-20-praha-14 adresa Skorkovská 1537, Kyje, 19800 Praha 9
+stk-31-21-praha-7 adresa Za elektrárnou 781/19, Holešovice, 17000 Praha 7
+stk-31-22-praha-6 adresa Karlovarská 814/115, Řepy, 16100 Praha 6
+stk-31-23-praha-4 adresa Dobronická 1216/28, Kunratice, 14800 Praha 4
+stk-31-25-praha-10-uhrineves adresa Podleská 1545/1, Uhříněves, 10400 Praha 10
+stk-31-26-praha-4 adresa Ohradní 8/16, Michle, 14000 Praha 4
+stk-31-27-praha-8 adresa Lodžská 814/24a, Bohnice, 18100 Praha 8
+stk-31-28-praha-8 adresa Mezi vodami 1097/25, Modřany, 14300 Praha 4
+stk-31-30-praha-3 adresa Osiková 2688/2, Žižkov, 13000 Praha 3
+stk-31-31-praha-9-letnany obec Letňany 855, 19900 Praha 9
+stk-31-32-praha-10 adresa Brigádníků 3067/6, Strašnice, 10000 Praha 10
+stk-31-33-praha-8 adresa K Ládví 925, Čimice, 18400 Praha 8
+stk-31-34-praha-8 adresa Dopraváků 723/1, Dolní Chabry, 18400 Praha 8
+stk-32-01-pribram adresa K Podlesí 539, Příbram VI-Březové Hory, 26101 Příbram
+stk-32-02-melnik adresa Mladoboleslavská 2801, 27601 Mělník
+stk-32-03-slany adresa Netovická 350, 27401 Slaný
+stk-32-04-uhlirske-janovice adresa Kolínská 670, 28504 Uhlířské Janovice
+stk-32-05-divisov obec Divišov
+stk-32-06-dobrovice adresa Kosořická 580, 29441 Dobrovice
+stk-32-07-kladno adresa Vašíčkova 71, 27204 Kladno
+stk-32-08-pribram adresa Obecnická 323, Příbram I, 26101 Příbram
+stk-32-09-nymburk adresa Maršála Koněva 660/44, 28802 Nymburk
+stk-32-10-kolin adresa Ovčárecká 509, Sendražice, 28002 Kolín
+stk-32-11-mnisek-pod-brdy adresa Nádražní 439, 25210 Mníšek pod Brdy
+stk-32-12-rakovnik-ii adresa Luženská 1992, Rakovník II, 26901 Rakovník
+stk-32-13-brandys-nad-labem-stara-boleslav adresa Zápská 2257, Brandýs nad Labem, 25001 Brandýs nad Labem-Stará Boleslav
+stk-32-14-kladno obec Kladno
+stk-32-15-kralupy-nad-vltavou adresa Přemyslova 431, 27801 Kralupy nad Vltavou
+stk-32-16-kutna-hora adresa Hrnčířská 207, Karlov, 28401 Kutná Hora
+stk-32-17-horovice adresa Masarykova 1432/34b, 26801 Hořovice
+stk-32-18-kosmonosy adresa Boleslavská 1042, 29306 Kosmonosy
+stk-32-19-kostelec-nad-cernymi-lesy adresa náměstí Smiřických 16, 28163 Kostelec nad Černými lesy
+stk-32-20-nymburk obec Nymburk
+stk-32-21-pribram-i adresa č.p. 121, 26101 Drásov
+stk-32-22-brezova-olesko adresa Hlavní 9, Březová, 25245 Březová-Oleško
+stk-32-23-benesov adresa Dlouhé Pole 2, 25601 Benešov
+stk-32-24-horovice adresa Masarykova 392/20, 26801 Hořovice
+stk-32-25-horomerice adresa Suchdolská 682, 25262 Horoměřice
+stk-32-26-libcice-nad-vltavou adresa Vltavská 7, 25266 Libčice nad Vltavou
+stk-32-27-ricany adresa Kolovratská 2020, 25101 Říčany
+stk-32-28-kraluv-dvur adresa Pod Hájem 372, 26701 Králův Dvůr
+stk-32-29-nymburk adresa Dopravní 2098, 28802 Nymburk
+stk-32-30-caslav adresa Vrchovská 1760, Čáslav-Nové Město, 28601 Čáslav
+stk-32-31-roztoky adresa Přílepská 1909, 25263 Roztoky
+stk-32-32-tuklaty adresa Hlavní 182, 25082 Tuklaty
+stk-32-33-cechtice obec Čechtice
+stk-32-34-mlada-boleslav adresa Havlíčkova 1432, Mladá Boleslav II, 29301 Mladá Boleslav
+stk-32-35-sedlcany adresa Strojírenská 741, 26401 Sedlčany
+stk-32-36-dymokury adresa Nouzov 82, 28901 Chotěšice
+stk-32-37-vlasim adresa Průmyslová 1851, 25801 Vlašim
+stk-32-38-velim adresa Palackého 94, 28101 Velim
+stk-32-39-nove-straseci adresa Průmyslová 1208, 27101 Nové Strašecí
+stk-32-40-lysa-nad-labem adresa K Milovicům 1921, 28922 Lysá nad Labem
+stk-32-41-pribram-v adresa Příbram V-Zdaboř 633, 26101 Příbram
+stk-32-42-kladno-dubi adresa Kročehlavská 1025, Dubí, 27203 Kladno
+stk-32-43-dolni-brezany adresa Pražská 830, 25241 Dolní Břežany
+stk-32-46-kladno-svermov adresa 28. října 1503, Švermov, 27309 Kladno
+stk-32-47-brandys-nad-labem adresa Karla Lípy 1678, Brandýs nad Labem, 25001 Brandýs nad Labem-Stará Boleslav
+stk-32-48-brandys-nad-labem adresa Karla Lípy 1678, Brandýs nad Labem, 25001 Brandýs nad Labem-Stará Boleslav
+stk-32-49-zasmuky obec Zásmuky
+stk-32-50-libeznice adresa Mělnická 1060, 25065 Líbeznice
+stk-32-51-melnik adresa Na Malém Spořilově 4151, 27601 Mělník
+stk-32-52-mlada-boleslav adresa Jičínská 414, Mladá Boleslav III, 29301 Mladá Boleslav
+stk-32-53-horovice obec Hořovice
+stk-62-04-melnik adresa Na Průhoně 3412, 27601 Mělník
+stk-62-50-slany adresa Pražská 244, 27401 Slaný
+stk-62-51-sedlcany obec Sedlčany
+stk-62-52-mestec-kralove adresa Pražská 744, 28903 Městec Králové
+stk-62-53-melnicke-vtelno obec Mělnické Vtelno
+stk-35-04-liberec adresa Tanvaldská 1106, Liberec XXX-Vratislavice nad Nisou, 46311 Liberec
+stk-35-12-novy-bor adresa Liberecká 558, Arnultovice, 47301 Nový Bor
+stk-35-17-jablonec-nad-nisou adresa Želivského 1/10, Rýnovice, 46605 Jablonec nad Nisou
+stk-35-18-jablonec-nad-nisou adresa Belgická 5061, Rýnovice, 46605 Jablonec nad Nisou
+stk-35-19-liberec adresa Mrštíkova 638/2, Liberec III-Jeřáb, 46007 Liberec
+stk-35-22-ceska-lipa adresa Žitavská 3112, 47006 Česká Lípa
+stk-35-25-ceska-lipa adresa Mánesova 1477, 47001 Česká Lípa
+stk-35-26-raspenava adresa Frýdlantská 772, 46401 Raspenava
+stk-35-28-ceska-lipa adresa Kovářova 3189, 47001 Česká Lípa
+stk-35-29-liberec-xi-ruzodol-i adresa Londýnská 590/85, Liberec XI-Růžodol I, 46001 Liberec
+stk-35-30-cesky-dub adresa Sobotice 15, 46343 Český Dub
+stk-36-17-turnov adresa Nudvojovická 1681, 51101 Turnov
+stk-36-21-vysoke-nad-jizerou adresa Dr. Karla Farského 300, 51211 Vysoké nad Jizerou
+stk-36-37-jilemnice adresa K Javorku 982, 51401 Jilemnice
+stk-65-14-brniste-jachymov-1 obec Jáchymov 1, 47129 Brniště
+stk-35-01-krasna-lipa adresa Alšova 1075/7, 40746 Krásná Lípa
+stk-35-02-decin adresa Předmostí 1839/2, Děčín V-Rozbělesy, 40502 Děčín
+stk-35-03-podborany adresa Hlubanská 741, 44101 Podbořany
+stk-35-05-litomerice obec Litoměřice
+stk-35-06-most adresa tř. Budovatelů 624/21, 43401 Most
+stk-35-07-lubenec adresa Pražská 375, 43983 Lubenec
+stk-35-08-louny adresa Rybalkova 2765, 44001 Louny
+stk-35-09-klasterec-nad-ohri obec Klášterec nad Ohří
+stk-35-10-chomutov adresa Obchodní zóna 252, 43111 Otvice
+stk-35-11-dubi-mstisov adresa K Emance 291, Mstišov, 41703 Dubí
+stk-35-13-roudnice-nad-labem adresa Žižkova 2483, 41301 Roudnice nad Labem
+stk-35-14-zatec adresa U Oharky 3093, 43801 Žatec
+stk-35-15-obrnice adresa České Zlatníky 87, 43401 Obrnice
+stk-35-16-chlumec adresa Hrbovická 105, Hrbovice, 40339 Chlumec
+stk-35-20-janov adresa Podkrušnohorská 8, Janov, 43542 Litvínov
+stk-35-21-sporice adresa č.p. 480, 43101 Spořice
+stk-35-23-usti-nad-labem adresa Havířská 360/29, Všebořice, 40010 Ústí nad Labem
+stk-35-24-usti-nad-labem adresa Podhoří 361/2, Všebořice, 40010 Ústí nad Labem
+stk-35-27-decin adresa Oblouková 1416/9, Děčín I-Děčín, 40502 Děčín
+stk-35-31-teplice adresa V lipách 3275, 41501 Teplice
+stk-35-32-litomerice adresa U Trati 2213, Předměstí, 41201 Litoměřice
+stk-35-33-varnsdorf adresa Strakonická 3242, 40747 Varnsdorf
+stk-35-34-decin obec Děčín
+stk-35-35-ceske-zlatniky obec České Zlatníky
+stk-35-36-udlice adresa Droužkovická 476, 43141 Údlice
+stk-35-37-most obec Most
+stk-35-38-lovosice obec Lovosice
+stk-65-11-decin adresa č.p. 130, 40741 Dobrná
+stk-65-12-libesice adresa Zimoř 8, 41145 Liběšice
+stk-65-15-krasny-dvur adresa č.p. 9, 43972 Krásný Dvůr
+stk-65-16-rana adresa č.p. 145, 43924 Raná
+stk-34-02-sokolov adresa Citická 2069, 35601 Sokolov
+stk-34-09-sadov obec Sadov
+stk-34-10-cheb adresa Vrázova 2626/16, 35002 Cheb
+stk-34-16-sokolov adresa Chebská 2239, 35601 Sokolov
+stk-34-17-marianske-lazne adresa Tepelská 551/5, Úšovice, 35301 Mariánské Lázně
+stk-34-20-karlovy-vary adresa Hroznětínská 402/4, Bohatice, 36004 Karlovy Vary
+stk-34-21-touzim adresa Plzeňská 575, 36401 Toužim
+stk-34-28-chodov adresa Vintířovská 1119, 35735 Chodov
+stk-34-29-as adresa Anglická 2863, 35201 Aš
+stk-34-34-jenisov adresa Daimlerova 271, 36001 Jenišov
+stk-34-01-plzen adresa Domažlická 1025/126, Skvrňany, 31800 Plzeň
+stk-34-03-susice adresa Čímice u Sušice 77
+stk-34-04-myto adresa Plzeňská 569, 33805 Mýto
+stk-34-06-klatovy adresa Domažlické předměstí 610, Klatovy III, 33901 Klatovy
+stk-34-07-tachov adresa Oldřichovská 1511, 34701 Tachov
+stk-34-08-horsovsky-tyn adresa Nádražní 70, Velké Předměstí, 34601 Horšovský Týn
+stk-34-11-plzen adresa Nepomucká 119/48, Hradiště, 32600 Plzeň
+stk-34-12-klatovy obec Klatovy
+stk-34-13-plzen adresa Koterovská 2482/156a, Východní Předměstí, 32600 Plzeň
+stk-34-14-blovice adresa Fügnerova 404, 33601 Blovice
+stk-34-15-kaznejov adresa Rybnice u Kaznějova 155
+stk-34-18-myto adresa Plzeňská 23, 33805 Mýto
+stk-34-19-domazlice adresa č.p. 111, 34401 Chrastavice
+stk-34-22-vejprnice adresa Sokolská 705, 33027 Vejprnice
+stk-34-23-rokycany adresa Pivovarská 146, Nové Město, 33701 Rokycany
+stk-34-24-horazdovice adresa Tyršova 356, 34101 Horažďovice
+stk-34-25-kozlany adresa Na Mazancích 349, 33144 Kožlany
+stk-34-27-prestice adresa Tř. 1. máje 700, 33401 Přeštice
+stk-34-30-klatovy adresa K Letišti 670, Klatovy II, 33901 Klatovy
+stk-34-31-bor adresa Plzeňská 667, 34802 Bor
+stk-34-32-susice obec Sušice
+stk-34-33-stribro obec Stříbro
+stk-64-01-klatovy obec Klatovy
+stk-64-09-blovice obec Blovice
+stk-33-01-blatna adresa Vrbenská 1526, 38801 Blatná
+stk-33-02-cesky-krumlov adresa č.p. 195, 38201 Dolní Třebonín
+stk-33-03-strakonice adresa Písecká 513, Strakonice I, 38601 Strakonice
+stk-33-04-sezimovo-usti adresa Pod Kovosvitem 1135, 39102 Sezimovo Ústí
+stk-33-05-tabor adresa Měšická 1993/2, 39002 Tábor
+stk-33-06-ceske-budejovice adresa Rudolfovská tř. 1988/17, České Budějovice 3, 37001 České Budějovice
+stk-33-07-ceske-budejovice adresa Pekárenská 255/77, České Budějovice 4, 37004 České Budějovice
+stk-33-08-jindrichuv-hradec adresa Jarošovská 869, Jindřichův Hradec II, 37701 Jindřichův Hradec
+stk-33-09-vodnany adresa Stožická 840, Vodňany II, 38901 Vodňany
+stk-33-10-pisek adresa Hradišťská 2439, Budějovické Předměstí, 39701 Písek
+stk-33-12-jindrichuv-hradec obec Jindřichův Hradec
+stk-33-13-tyn-nad-vltavou adresa Táborská 568, 37501 Týn nad Vltavou
+stk-33-14-tabor adresa Pelhřimovská 2940, 39002 Tábor
+stk-33-15-vlachovo-brezi adresa Žižkova 117, 38422 Vlachovo Březí
+stk-33-17-vlachovo-brezi adresa č.p. 100, 38422 Chlumany
+stk-33-18-pisek adresa U Hřebčince 2534, Budějovické Předměstí, 39701 Písek
+stk-33-19-milevsko obec Milevsko
+stk-33-20-ceske-budejovice obec České Budějovice
+stk-33-21-milevsko adresa Sažinova 1438, 39901 Milevsko
+stk-33-22-trebon adresa Jiráskova 1202, Třeboň II, 37901 Třeboň
+stk-33-23-sobeslav adresa Nová 514, Soběslav II, 39201 Soběslav
+stk-33-24-sobeslav adresa Nová 515, Soběslav II, 39201 Soběslav
+stk-33-25-prachatice adresa Vodňanská 964, Prachatice II, 38301 Prachatice
+stk-33-26-mirotice adresa Družstevní 335, 39801 Mirotice
+stk-33-27-kajov obec Kájov
+stk-33-28-dacice obec Dačice
+stk-33-29-vodnany adresa Číčenická 1192, Vodňany II, 38901 Vodňany
+stk-63-02-smilovy-hory adresa Stojslavice 4, 39143 Smilovy Hory
+stk-63-04-trebon adresa Přesecká 164, Břilice, 37901 Třeboň
+stk-63-05-ceske-budejovice adresa č.p. 198, 37001 Homole
+stk-63-09-dacice obec Dačice
+stk-36-01-trutnov adresa Mladobucká 483, Horní Staré Město, 54102 Trutnov
+stk-36-06-jicin adresa Hradecká 1122, Valdické Předměstí, 50601 Jičín
+stk-36-07-rychnov-nad-kneznou adresa Soukenická 242, 51601 Rychnov nad Kněžnou
+stk-36-08-nove-mesto-nad-metuji obec Nové Město nad Metují
+stk-36-09-hradec-kralove adresa Na Rybárně 203/5, Pražské Předměstí, 50002 Hradec Králové
+stk-36-11-rychnov-nad-kneznou adresa Ekologická 348, 51601 Rychnov nad Kněžnou
+stk-36-14-ceska-skalice adresa Jiřinková 276, Malá Skalice, 55203 Česká Skalice
+stk-36-15-jicin adresa Průmyslová 1256, Valdické Předměstí, 50601 Jičín
+stk-36-18-hradec-kralove adresa Bratří Štefanů 492/63, Slezské Předměstí, 50003 Hradec Králové
+stk-36-23-nachod adresa Dobenínská 2014, 54701 Náchod
+stk-36-24-dvur-kralove-nad-labem adresa Nedbalova 573, 54401 Dvůr Králové nad Labem
+stk-36-27-smirice obec Smiřice
+stk-36-30-nechanice adresa č.p. 19, 50315 Sovětice
+stk-36-31-rychnov-nad-kneznou adresa Ještětice 110, 51601 Solnice
+stk-36-35-vrchlabi adresa Na bělidle 1652, 54301 Vrchlabí
+stk-36-36-chlumec-nad-cidlinou adresa Pražská 782, Chlumec nad Cidlinou IV, 50351 Chlumec nad Cidlinou
+stk-36-38-novy-bydzov obec Nový Bydžov
+stk-36-39-trebechovice-pod-orebem adresa Pardubická 1338, 50346 Třebechovice pod Orebem
+stk-36-40-trutnov adresa Horská 932, Střední Předměstí, 54101 Trutnov
+stk-36-41-jetrichov obec Jetřichov
+stk-36-45-rychnov-nad-kneznou adresa Pod Budínem 1699, 51601 Rychnov nad Kněžnou
+stk-36-48-nova-paka obec Nová Paka
+stk-36-51-hradec-kralove obec Hradec Králové
+stk-66-03-hlusice adresa č.p. 1, 50356 Hlušice
+stk-66-17-lhota-pod-libcany obec Lhota pod Libčany
+stk-36-04-ceska-trebova adresa Podbranská 2047, 56002 Česká Třebová
+stk-36-05-chrudim adresa Vlčnov 30, 53701 Chrudim
+stk-36-10-pardubice adresa Hradišťská 551, Polabiny, 53353 Pardubice
+stk-36-12-svitavy adresa Petrusova 1658/2, Předměstí, 56802 Svitavy
+stk-36-13-usti-nad-orlici adresa Třebovská 348, Hylváty, 56203 Ústí nad Orlicí
+stk-36-16-svitavy adresa V Zahrádkách 2366/23, Předměstí, 56802 Svitavy
+stk-36-19-pardubice adresa Průmyslová 381, Pardubičky, 53301 Pardubice
+stk-36-20-chrudim adresa Dašická 248, Chrudim IV, 53701 Chrudim
+stk-36-22-pardubice adresa Semtín 100, 53353 Pardubice
+stk-36-25-vysoke-myto adresa Vraclavská 523, Pražské Předměstí, 56601 Vysoké Mýto
+stk-36-28-jablonne-nad-orlici adresa U Koupaliště 180, 56164 Jablonné nad Orlicí
+stk-36-32-hlinsko adresa Poličská 1365, 53901 Hlinsko
+stk-36-33-usti-nad-orlici adresa Letohradská 100, Oldřichovice, 56206 Ústí nad Orlicí
+stk-36-34-skutec adresa Vilibalda Svobody 948, 53973 Skuteč
+stk-36-42-vysoke-myto adresa Vračovice 1, 56601 Vračovice-Orlov
+stk-36-43-pardubice adresa Fáblovka 404, Polabiny, 53352 Pardubice
+stk-36-44-svitavy adresa Dimitrovova 1110/2, Předměstí, 56802 Svitavy
+stk-36-46-moravska-trebova adresa Svitavská 1610/62a, Předměstí, 57101 Moravská Třebová
+stk-36-47-chrudim adresa Obce Ležáků 758, Chrudim III, 53701 Chrudim
+stk-66-04-chornice adresa Trnavská 50, 56942 Chornice
+stk-66-16-letohrad adresa Orlice 282, 56151 Letohrad
+stk-66-18-slatinany adresa Kunčí 32, 53821 Slatiňany
+stk-33-11-pelhrimov adresa Skrýšovská 1968, 39301 Pelhřimov
+stk-33-16-humpolec adresa Pelhřimovská 738, 39601 Humpolec
+stk-33-30-pelhrimov obec Pelhřimov
+stk-36-03-havlickuv-brod adresa Lidická 3974, 58001 Havlíčkův Brod
+stk-36-26-havlickuv-brod adresa Baštínov 126, Mírovka, 58001 Havlíčkův Brod
+stk-36-29-chotebor adresa U Střelnice 1724, 58301 Chotěboř
+stk-36-49-svetla-nad-sazavou adresa Zahrádecká 987, 58291 Světlá nad Sázavou
+stk-37-01-trebic obec Třebíč
+stk-37-06-velke-mezirici adresa Jestřabec 2044, 59401 Velké Meziříčí
+stk-37-09-jihlava adresa Znojemská 2380/82, 58601 Jihlava
+stk-37-11-trebic obec Třebíč
+stk-37-14-jihlava adresa Brtnická 1002/23, 58601 Jihlava
+stk-37-24-zdar-nad-sazavou adresa Jihlavská 759/4, Žďár nad Sázavou 1, 59101 Žďár nad Sázavou
+stk-37-30-moravske-budejovice adresa Lažínky 71, 67602 Moravské Budějovice
+stk-37-33-nove-veseli adresa Žďárská 311, 59214 Nové Veselí
+stk-37-41-kralice-nad-oslavou adresa Nad Kralickým kopcem 307, 67573 Kralice nad Oslavou
+stk-37-46-lipnik adresa č.p. 148, 67552 Dolní Vilémovice
+stk-37-52-trebic adresa Na Nivkách 305, Týn, 67401 Třebíč
+stk-37-53-telc adresa Radkovská 230, Telč-Staré Město, 58856 Telč
+stk-37-55-dlouha-brtnice adresa č.p. 165, 58834 Dlouhá Brtnice
+stk-37-63-jihlava adresa Žižkova 5428/120, 58601 Jihlava
+stk-37-64-okrisky adresa Jihlavská 595, 67521 Okříšky
+stk-37-65-jihlava adresa Mlýnská 5496/60, 58601 Jihlava
+stk-37-74-bystrice-nad-pernstejnem adresa Vírská 1510, 59301 Bystřice nad Pernštejnem
+stk-66-19-havlickuv-brod adresa Poděbaby 188, 58001 Havlíčkův Brod
+stk-67-11-dolni-cerekev adresa Dolní Cerekev 276
+stk-67-17-zdar-nad-sazavou obec Žďár nad Sázavou
+stk-67-21-trebic adresa Žďárského 183, 67401 Kožichovice
+stk-67-25-velke-mezirici adresa č.p. 51, 59401 Horní Radslavice
+stk-67-44-strazek adresa č.p. 172, 59253 Strážek
+stk-37-07-kunstat adresa Palackého 154, 67972 Kunštát
+stk-37-10-brno adresa Kulkova 946/30, Maloměřice, 61400 Brno
+stk-37-15-brno adresa Sladkovského 2834/7, Královo Pole, 61200 Brno
+stk-37-16-brno adresa Hájecká 1068/14, Černovice, 61800 Brno
+stk-37-17-hrusovany-nad-jevisovkou obec Hrušovany nad Jevišovkou
+stk-37-18-skalice-nad-svitavou adresa č.p. 169, 67901 Skalice nad Svitavou
+stk-37-20-hodonin adresa Měšťanská 4339/146a, 69501 Hodonín
+stk-37-21-hustopece adresa Hybešova 62/14, 69301 Hustopeče
+stk-37-22-brno adresa Opavská 26/8, Štýřice, 63900 Brno
+stk-37-25-slavkov-u-brna adresa Československé armády 217, 68401 Slavkov u Brna
+stk-37-26-kurim adresa Tišnovská 1968/33, 66434 Kuřim
+stk-37-28-boskovice adresa Dřevařská 2250/33, 68001 Boskovice
+stk-37-31-tisnov adresa Za Mlýnem 5, 66601 Tišnov
+stk-37-34-lednice adresa Nejdecká 719, 69144 Lednice
+stk-37-35-rosice adresa Brněnská 1242, 66501 Rosice
+stk-37-36-blansko adresa Poříčí 2301/17, 67801 Blansko
+stk-37-37-kyjov adresa Boršovská 2622/91, Nětčice, 69701 Kyjov
+stk-37-40-veseli-nad-moravou adresa tř. Masarykova 1663, 69801 Veselí nad Moravou
+stk-37-47-pohorelice adresa Brněnská 1019, 69123 Pohořelice
+stk-37-48-vyskov adresa Průmyslová 591/1, Vyškov-Předměstí, 68201 Vyškov
+stk-37-49-moravsky-krumlov adresa Okružní 399, 67201 Moravský Krumlov
+stk-37-51-znojmo adresa Dobšická 3697/6, 66902 Znojmo
+stk-37-54-brno adresa Vídeňská 267/106d, Přízřenice, 61900 Brno
+stk-37-56-brno adresa Jihlavská 716/29, Starý Lískovec, 62500 Brno
+stk-37-57-brno adresa Řípská 1310/11e, Slatina, 62700 Brno
+stk-37-58-jirikovice adresa Rohlenka 250, 66451 Jiříkovice
+stk-37-59-tetcice adresa Palackého 379, 66417 Tetčice
+stk-37-60-zbraslav adresa č.p. 448, 28521 Zbraslavice
+stk-37-61-brno adresa K terminálu 700/1, Horní Heršpice, 61900 Brno
+stk-37-62-modrice adresa Brněnská 404, 66442 Modřice
+stk-37-66-znojmo obec Znojmo
+stk-37-69-brno-lisen adresa Trnkova 2785/144a, Líšeň, 62800 Brno
+stk-37-70-brno-cernovice obec Brno-Černovice
+stk-37-72-brno-cernovice obec Brno-Černovice
+stk-37-73-breclav obec Břeclav
+stk-37-75-kasnice adresa č.p. 93, 69172 Kašnice
+stk-37-76-bucovice adresa Ždánská 906, 68501 Bučovice
+stk-67-14-brno adresa Řípská 1310/11e, Slatina, 62700 Brno
+stk-67-23-znojmo adresa K Sídlišti 604/11, Přímětice, 66904 Znojmo
+stk-67-32-kurim obec Kuřim
+stk-67-40-breclav adresa Sovadinova 436/8, 69002 Břeclav
+stk-67-43-boritov adresa Úvoz 326, 67921 Bořitov
+stk-67-45-blizkovice adresa č.p. 325, 67155 Blížkovice
+stk-37-02-prostejov adresa Letecká 3753/2, 79601 Prostějov
+stk-37-23-prostejov obec Prostějov
+stk-37-42-konice adresa Vrchlického 349, 79852 Konice
+stk-38-01-jesenik adresa Slunná 98, Bukovice, 79001 Jeseník
+stk-38-02-sumperk adresa Žerotínova 3403/44, 78701 Šumperk
+stk-38-03-sternberk adresa Litovelská 2585/14, 78501 Šternberk
+stk-38-04-olomouc adresa Lazecká 393/70a, Lazce, 77900 Olomouc
+stk-38-06-jesenik adresa U Bělidla 926/3, 79001 Jeseník
+stk-38-07-sumperk adresa Žerotínova 830/63, 78701 Šumperk
+stk-38-12-prerov adresa Nivky 258, Přerov III-Lověšice, 75002 Přerov
+stk-38-13-hranice adresa Hranická 505, Hranice IV-Drahotuše, 75361 Hranice
+stk-38-18-olomouc obec Olomoucký kraj
+stk-38-26-prerov adresa Teličkova 433/35, Přerov II-Předmostí, 75124 Přerov
+stk-38-35-zabreh adresa Na Křtaltě 846/37b, 78901 Zábřeh
+stk-38-36-olomouc-hodolany obec Hodolany 566, 77900 Olomouc
+stk-38-39-zabreh adresa Lesnická 2179/2a, 78901 Zábřeh
+stk-38-43-olomouc obec Olomoucký kraj
+stk-38-44-sumperk adresa Jesenická 3071/1d, 78701 Šumperk
+stk-38-46-litovel adresa Příčná 1269/11, 78401 Litovel
+stk-38-47-lipnik-nad-becvou adresa Na Zelince 1537, Lipník nad Bečvou I-Město, 75131 Lipník nad Bečvou
+stk-38-51-olomouc adresa Týnecká 833/39, Holice, 77900 Olomouc
+stk-68-01-dubicko adresa Družstevní 5, 78972 Dubicko
+stk-68-13-olomouc adresa Pode Mlýnem 763/11, Holice, 77900 Olomouc
+stk-68-14-hranice adresa Tovární 605, Hranice I-Město, 75301 Hranice
+stk-68-16-drevohostice adresa Lapač 450, 75114 Dřevohostice
+stk-38-05-frydek-mistek adresa Beskydská 2299, Místek, 73801 Frýdek-Místek
+stk-38-08-ostrava adresa Špálova 1095/11, Přívoz, 70200 Ostrava
+stk-38-09-bruntal adresa Krnovská 1961/16a, 79201 Bruntál
+stk-38-10-opava adresa Slavkovská 39/3, Jaktař, 74707 Opava
+stk-38-11-karvina adresa Bohumínská 1876/2, Nové Město, 73506 Karviná
+stk-38-14-ostrava adresa U Řeky 660, Hrabová, 72000 Ostrava
+stk-38-15-senov-u-noveho-jicina obec Šenov u Nového Jičína
+stk-38-16-koprivnice adresa Dělnická 831/81, 74221 Kopřivnice
+stk-38-20-horni-sucha obec Horní Suchá
+stk-38-21-rychvald obec Rychvald
+stk-38-22-sviadnov adresa Ostravská 264, 73925 Sviadnov
+stk-38-23-ostrava adresa Vítkovická 3258/9, Moravská Ostrava, 70200 Ostrava
+stk-38-24-trinec adresa Frýdecká 272, Staré Město, 73961 Třinec
+stk-38-25-hlucin adresa Markvartovická 1791/7a, 74801 Hlučín
+stk-38-27-opava adresa Těšínská 2868/37a, Předměstí, 74601 Opava
+stk-38-28-frenstat-pod-radhostem adresa Martinská čtvrť 1705, 74401 Frenštát pod Radhoštěm
+stk-38-29-ostrava adresa Servisní 5556/1, Třebovice, 72200 Ostrava
+stk-38-30-krnov adresa Ve Vrbině 1120/4, Pod Cvilínem, 79401 Krnov
+stk-38-31-bruntal adresa Zahradní 1925/44a, 79201 Bruntál
+stk-38-32-karvina adresa Za Splavem 884/2, Ráj, 73401 Karviná
+stk-38-33-petrvald adresa Ostravská 1833, 73541 Petřvald
+stk-38-34-ostrava adresa Krmelínská 827/13, Hrabová, 72000 Ostrava
+stk-38-37-velke-albrechtice obec Velké Albrechtice
+stk-38-38-senov adresa Pod Šodkem 1618, 73934 Šenov
+stk-38-40-stepankovice adresa Slezská 643/3, 74728 Štěpánkovice
+stk-38-41-navsi adresa č.p. 976, 73992 Návsí
+stk-38-42-ostrava adresa Oběžná 2086/13, Mariánské Hory, 70900 Ostrava
+stk-38-48-koprivnice adresa Štefánikova 221/20h, 74221 Kopřivnice
+stk-38-49-frydek-mistek adresa 17. listopadu 2269, Místek, 73801 Frýdek-Místek
+stk-38-50-havirov adresa Železničářů 1529/1c, Město, 73601 Havířov
+stk-38-52-bruntal adresa Ruská 1449/10, 79201 Bruntál
+stk-38-53-karvina-nove-mesto obec Nové Město 2, 73506 Karviná
+stk-38-54-cesky-tesin obec Český Těšín
+stk-38-55-ostrava-radvanice adresa Linkova 1407/12, Radvanice, 71600 Ostrava
+stk-38-56-staric obec Staříč
+stk-68-15-hlucin-darkovicky adresa Jandova 39/68, Darkovičky, 74801 Hlučín
+stk-37-03-brezolupy adresa č.p. 475, 68713 Březolupy
+stk-37-12-kromeriz adresa Bílanská 2595/95, 76701 Kroměříž
+stk-37-13-zlin-malenovice adresa třída 3. května 1147, Malenovice, 76302 Zlín
+stk-37-19-stare-mesto adresa Luční čtvrť 1824, 68603 Staré Město
+stk-37-27-uhersky-brod adresa U Korečnice 2834, 68801 Uherský Brod
+stk-37-29-kromeriz adresa Hulínská 2383/3, 76701 Kroměříž
+stk-37-32-valasske-klobouky adresa Brumovská 279, 76601 Valašské Klobouky
+stk-37-38-valasske-klobouky adresa Brumovská 456, 76601 Valašské Klobouky
+stk-37-39-kromeriz adresa Hulínská 3221/26, 76701 Kroměříž
+stk-37-43-holesov adresa Palackého 464, Všetuly, 76901 Holešov
+stk-37-44-kunovice adresa náměstí Svobody 578, 68604 Kunovice
+stk-37-45-roznov-pod-radhostem adresa Tvarůžkova 2491, 75661 Rožnov pod Radhoštěm
+stk-37-67-otrokovice adresa Letiště 1894, 76502 Otrokovice
+stk-37-68-vizovice obec Vizovice
+stk-37-71-uherske-hradiste adresa Sokolovská 1792, Mařatice, 68601 Uherské Hradiště
+stk-38-17-valasske-mezirici adresa Palackého 220, 75701 Valašské Meziříčí
+stk-38-19-vsetin adresa Bobrky 2270, 75501 Vsetín
+stk-38-45-policna adresa č.p. 508, 75701 Poličná
+stk-67-01-lukov obec Lukov
+stk-67-38-ostrozska-lhota adresa č.p. 413, 68723 Ostrožská Lhota
+stk-67-42-babice adresa Babice 52, 25168 Řehenice
+hotovo 400 / 400

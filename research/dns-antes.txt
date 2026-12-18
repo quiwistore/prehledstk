@@ -1,0 +1,8 @@
+DNS antes del cambio a Workers (18/12/2026), vista pública (proxied Cloudflare):
+prehledstk.com.		171	IN	A	104.21.2.105
+prehledstk.com.		171	IN	A	172.67.129.22
+www.prehledstk.com.	300	IN	A	172.67.129.22
+www.prehledstk.com.	300	IN	A	104.21.2.105
+prehledstk.com.		86400	IN	NS	otto.ns.cloudflare.com.
+prehledstk.com.		86400	IN	NS	elaine.ns.cloudflare.com.
+Origen: RunCloud/LiteSpeed (x-turbo-charged-by). Backup de registros reales: research/dns-antes-worker.json (publicar-worker.sh).

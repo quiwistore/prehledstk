@@ -23,7 +23,7 @@ const desc = `Přehled ${o.list.length === 1 ? 'stanice' : `všech ${o.list.leng
   <h1 style="color:var(--verde);font-size:1.7rem">STK v okrese {o.okres}</h1>
   <p class="lede">Autorizované stanice technické kontroly v okrese {o.okres} podle měst, s přímými kontakty.</p>
   {Object.values(mesta).map(mm => <>
-    <h2><a href={`/stk/${mm.slug}/`}>{mm.mesto}</a></h2>
+    <h2>{mm.n >= 2 ? <a href={`/stk/${mm.slug}/`}>{mm.mesto}</a> : mm.mesto}</h2>
     <div class="grid">
       {o.list.filter(s => s.mestoSlug === mm.slug).map(s => <a class="tarjeta" href={`/stanice/${s.slug}/`} style="display:block"><h3><i class="fa-solid fa-clipboard-check"></i>č. {s.cislo}</h3><p class="meta">{s.provozovatel.slice(0, 44)}</p><p class="meta">{s.ulice}</p></a>)}
     </div>

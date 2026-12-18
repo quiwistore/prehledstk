@@ -1,0 +1,24 @@
+DIAGNÓSTICO prehledstk.com — 18/12/2026
+
+Edad: primera impresión en GSC el 17/07/2026 (5 meses): se puede tocar.
+Hosting: RunCloud (LiteSpeed) detrás de Cloudflare. Sin script de AdSense; tenía ads.txt (con un carácter de más en el ID de cert., corregido).
+
+Serie diaria (GSC):
+- Luna de miel del 18 al 22/07: 1-4 clics/día, 470-750 impresiones, posición 10-13.
+- 23/07: cae a 12 impresiones y queda en 0-16 impresiones/día, posición 50-95, hasta hoy.
+- Patrón "Google la probó y la bajó" a los 5 días del lanzamiento (766 URLs publicadas de golpe).
+
+Señal por URL (120 días): 0 URLs con señal. En 160 días, solo fichas sueltas con 1-2 clics
+(stk-32-46-kladno-svermov 2 clics/88 impr.) y guías (cena-stk 91 impr. pos. 9; co-vzit-na-stk 46 impr.).
+
+Causa probable: 262 páginas de ciudad (194 con una sola estación = doorway que duplica la ficha), fichas que repiten el
+listado del MD ČR sin dato propio, precios "orientativos" sin fuente y publicación masiva.
+
+Receta aplicada (un solo cambio):
+1. Poda: 194 páginas /stk/<ciudad>/ con una sola estación -> 301 a la ficha de esa estación (research/poda-dic2026.txt, dist/_redirects).
+2. Dato propio por ficha: estaciones más cercanas con distancia (coordenadas de la dirección en RÚIAN/ČÚZK), cuántas hay a 10 y 25 km,
+   y para cada tipo de vehículo que la estación no revisa (NA, TRA, ZS, ADR), la más cercana que sí.
+3. Herramienta /kdy-mi-konci-stk/: fecha de la próxima STK según § 40 de la ley 56/2001 Sb. (texto vigente con la reforma 130/2025).
+4. Ficha: acciones internas arriba (calculadora, cercanas, qué llevar); contacto y navegación en "Kontakt a cesta"; sin iframe de Maps;
+   schema AutomotiveBusiness (antes AutoRepair); se sacaron de fichas y ciudades los precios y tiempos sin fuente.
+5. Sitemap con fecha fija; favicon completo.

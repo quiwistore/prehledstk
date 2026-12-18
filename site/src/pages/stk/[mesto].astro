@@ -7,7 +7,7 @@ export function getStaticPaths() {
   for (const s of stanice) {
     (mapa[s.mestoSlug] ||= { slug: s.mestoSlug, mesto: s.mesto.startsWith('Praha') ? 'Praha' : s.mesto, list: [] }).list.push(s);
   }
-  return Object.values(mapa).map(m => ({ params: { mesto: m.slug }, props: { m } }));
+  return Object.values(mapa).filter(m => m.list.length >= 2).map(m => ({ params: { mesto: m.slug }, props: { m } }));
 }
 const { m } = Astro.props;
 const kraj = m.list[0].kraj, krajSlug = m.list[0].krajSlug;
@@ -17,9 +17,8 @@ const schemaCol = { "@context":"https://schema.org","@type":"CollectionPage","na
   "mainEntity": { "@type":"ItemList","numberOfItems":m.list.length,"itemListElement":m.list.map((s,i)=>({"@type":"ListItem","position":i+1,"name":`STK č. ${s.cislo}`,"url":`https://prehledstk.com/stanice/${s.slug}/`})) } };
 const migas = {"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Úvod","item":"https://prehledstk.com/"},{"@type":"ListItem","position":2,"name":kraj,"item":`https://prehledstk.com/kraj/${krajSlug}/`},{"@type":"ListItem","position":3,"name":`STK ${m.mesto}`}]};
 const faq = [
-  { q: `Kolik stojí STK ve městě ${m.mesto}?`, a: `Ceny si každá stanice určuje sama — nejsou centrálně regulované. U osobního auta včetně měření emisí počítejte zpravidla s 1 300 až 2 700 Kč. Vyplatí se obvolat stanice a porovnat ceník.` },
-  { q: `Musím se na STK objednat předem?`, a: `Většina stanic funguje i bez objednání, ale termín po telefonu vám ušetří čekání — zejména na konci měsíce, kdy jezdí nejvíce řidičů s končící platností.` },
-  { q: `Jak dlouho prohlídka trvá?`, a: `Samotná technická prohlídka s měřením emisí zabere obvykle 30 až 60 minut. S čekáním počítejte celkově s hodinou až dvěma podle vytížení stanice.` }
+  { q: `Které stanice ve městě ${m.mesto} kontrolují motocykly a nákladní auta?`, a: (() => { const na = m.list.filter(s => s.druhy.includes('NA')).map(s => 'č. ' + s.cislo); return `Osobní auta kontroluje ${m.list.filter(s => s.druhy.includes('OA')).length} z ${m.list.length} stanic. Nákladní automobily: ${na.length ? na.join(', ') : 'žádná stanice ve městě'}. Druhy vozidel každé stanice podle seznamu Ministerstva dopravy najdete na její stránce.`; })() },
+  { q: `Kdy mi končí STK?`, a: `Osobní auto jede poprvé po 4 letech od registrace a pak každé 2 roky ode dne poslední prohlídky. Datum si spočítáte v naší kalkulačce na stránce Kdy mi končí STK.` },
 ];
 const schemaFaq = { "@context":"https://schema.org","@type":"FAQPage","mainEntity": faq.map(f => ({"@type":"Question","name":f.q,"acceptedAnswer":{"@type":"Answer","text":f.a}})) };
 ---
@@ -34,7 +33,7 @@ const schemaFaq = { "@context":"https://schema.org","@type":"FAQPage","mainEntit
   </div>
   <h2>Praktické informace</h2>
   <div class="grid">
-    <a class="tarjeta" href="/cena-stk/" style="display:block"><h3><i class="fa-solid fa-money-bill"></i>Kolik stojí STK</h3><p class="meta">Orientační ceny 2026 a z čeho se skládají.</p></a>
+    <a class="tarjeta" href="/kdy-mi-konci-stk/" style="display:block"><h3><i class="fa-solid fa-calendar-check"></i>Kdy mi končí STK</h3><p class="meta">Kalkulačka podle § 40 zákona 56/2001 Sb.</p></a>
     <a class="tarjeta" href="/co-vzit-na-stk/" style="display:block"><h3><i class="fa-solid fa-list-check"></i>Co vzít s sebou</h3><p class="meta">Doklady a příprava vozidla.</p></a>
     <a class="tarjeta" href="/platnost-stk/" style="display:block"><h3><i class="fa-solid fa-calendar-check"></i>Platnost STK</h3><p class="meta">Ověření online zdarma podle VIN.</p></a>
     <a class="tarjeta" href="/lhuty-stk/" style="display:block"><h3><i class="fa-solid fa-clock"></i>Lhůty prohlídek</h3><p class="meta">Auto 4+2, motorka 6+4, přívěsy.</p></a>

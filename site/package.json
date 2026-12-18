@@ -2,6 +2,6 @@
   "name": "prehledstk",
   "type": "module",
   "version": "1.0.0",
-  "scripts": { "dev": "astro dev", "build": "astro build" },
+  "scripts": { "dev": "astro dev", "build": "astro build && cd .. && node scripts/postbuild.mjs" },
   "dependencies": { "astro": "^5.0.0" }
 }

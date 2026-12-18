@@ -8,7 +8,7 @@ const mestaTop = {};
 for (const s of stanice) (mestaTop[s.mestoSlug] ||= { slug: s.mestoSlug, mesto: s.mesto.startsWith('Praha') ? 'Praha' : s.mesto, n: 0 }).n++;
 const top = Object.values(mestaTop).sort((a, b) => b.n - a.n).slice(0, 12);
 const title = `Přehled STK: všech ${stanice.length} stanic technické kontroly + platnost a ceny`;
-const desc = `Všech ${stanice.length} stanic technické kontroly v ČR s telefonem a adresou z oficiálních dat Ministerstva dopravy. Plus ověření platnosti STK zdarma, ceny 2026 a lhůty.`;
+const desc = `Všech ${stanice.length} stanic technické kontroly v ČR s telefonem a adresou z oficiálních dat Ministerstva dopravy. Plus kalkulačka, kdy vám končí STK, a nejbližší stanice s vzdáleností.`;
 ---
 <Base title={title} desc={desc}>
 <section class="hero">
@@ -18,7 +18,7 @@ const desc = `Všech ${stanice.length} stanic technické kontroly v ČR s telefo
     <div class="botonera">
       <a class="btn" href="/stanice/"><i class="fa-solid fa-magnifying-glass"></i> Najít stanici</a>
       <a class="btn sec" href="/platnost-stk/"><i class="fa-solid fa-calendar-check"></i> Platnost STK</a>
-      <a class="btn sec" href="/cena-stk/"><i class="fa-solid fa-money-bill"></i> Ceny 2026</a>
+      <a class="btn sec" href="/kdy-mi-konci-stk/"><i class="fa-solid fa-calculator"></i> Kdy mi končí STK</a>
     </div>
   </div>
 </section>
@@ -26,7 +26,7 @@ const desc = `Všech ${stanice.length} stanic technické kontroly v ČR s telefo
   <h2>To hlavní o STK v roce 2026</h2>
   <div class="grid">
     <a class="tarjeta" href="/platnost-stk/" style="display:block"><h3><i class="fa-solid fa-calendar-check"></i>Platnost STK online</h3><p class="meta">Zdarma podle VIN na oficiálním webu MD — a proč neplatí „do konce měsíce".</p></a>
-    <a class="tarjeta" href="/cena-stk/" style="display:block"><h3><i class="fa-solid fa-money-bill"></i>Cena: 1 300–2 700 Kč</h3><p class="meta">Orientační ceny s emisemi a proč se stanice liší.</p></a>
+    <a class="tarjeta" href="/cena-stk/" style="display:block"><h3><i class="fa-solid fa-money-bill"></i>Kolik stojí STK</h3><p class="meta">Z čeho se cena skládá a proč se stanice liší.</p></a>
     <a class="tarjeta" href="/lhuty-stk/" style="display:block"><h3><i class="fa-solid fa-clock"></i>Lhůty: auto 4+2</h3><p class="meta">Motorka 6+4 po novele, přívěsy, náklaďáky — celá tabulka.</p></a>
     <a class="tarjeta" href="/jizda-bez-stk/" style="display:block"><h3><i class="fa-solid fa-triangle-exclamation"></i>Propadlá STK</h3><p class="meta">Pokuta do 2 500 Kč na místě — a kdy hrozí víc.</p></a>
   </div>

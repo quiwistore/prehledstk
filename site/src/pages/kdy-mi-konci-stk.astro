@@ -1,0 +1,61 @@
+---
+// Kalkulačka: kdy je další pravidelná technická prohlídka (§ 40 zákona č. 56/2001 Sb., ve znění zákona č. 130/2025 Sb.).
+import Base from '../layouts/Base.astro';
+import stanice from '../data/stanice.json';
+import { REVIZE } from '../data/okoli.js';
+const kraje = [...new Map(stanice.map((s) => [s.krajSlug, s.kraj])).entries()].sort((a, b) => a[1].localeCompare(b[1], 'cs'));
+const ZAKON = 'https://www.zakonyprolidi.cz/cs/2001-56#p40';
+const DRUHY = [
+  ['oa', 'Osobní auto nebo dodávka do 3,5 t (běžné užití)', 'první po 4 letech od registrace, pak každé 2 roky'],
+  ['taxi', 'Osobní auto nebo dodávka: taxi, autopůjčovna, linková doprava, přednostní jízda', 'první po 1 roce, pak každý rok'],
+  ['moto', 'Motocykl (běžné užití)', 'první po 6 letech od registrace, pak každé 4 roky'],
+  ['motoTaxi', 'Motocykl: taxi, půjčovna, přednostní jízda', 'první po 1 roce, pak každý rok']
+];
+const faq = [
+  { q: 'Od kdy se počítá další lhůta?', a: 'Ode dne provedení předchozí pravidelné technické prohlídky, ne od konce té staré. Kdo jede o dva měsíce dřív, má platnost o dva měsíce kratší.' },
+  { q: 'Auto jsem dovezl z jiné země EU. Od kdy počítat první STK?', a: 'Od první registrace v jiném členském státě EU. Do kalkulačky zadejte toto datum, nebo datum poslední STK provedené v EU.' },
+  { q: 'Platí to i pro nákladní auta, autobusy a přívěsy?', a: 'Pro ně platí jiné lhůty, které kalkulačka nepočítá. Přehled najdete v článku o lhůtách STK.' },
+  { q: 'Kde si ověřím datum poslední STK?', a: 'V osvědčení o registraci vozidla, v protokolu z poslední prohlídky nebo zdarma podle VIN v aplikaci Ministerstva dopravy (viz článek o platnosti STK).' }
+];
+const schemaFaq = { "@context":"https://schema.org","@type":"FAQPage","mainEntity": faq.map(f => ({"@type":"Question","name":f.q,"acceptedAnswer":{"@type":"Answer","text":f.a}})) };
+---
+<Base title="Kdy mi končí STK? Kalkulačka další technické prohlídky" desc="Zadejte druh vozidla, datum první registrace a poslední STK: spočítáme, do kdy platí technická prohlídka a kdy jet na další, podle § 40 zákona 56/2001 Sb." schema={schemaFaq}>
+<main class="wrap">
+  <div class="migas"><a href="/">Úvod</a> › Kdy mi končí STK</div>
+  <p class="eyebrow">Kalkulačka</p>
+  <h1 style="color:var(--verde);font-size:1.7rem">Kdy mi končí STK?</h1>
+  <p class="lede">Spočítejte si, do kdy platí technická prohlídka. Kalkulačka používá lhůty z § 40 zákona č. 56/2001 Sb. pro osobní auta, dodávky do 3,5 t a motocykly.</p>
+  <form id="k" class="kalk" onsubmit="return false">
+    <label>Druh vozidla<select id="k-druh">{DRUHY.map(([v, t]) => <option value={v}>{t}</option>)}</select></label>
+    <label>Datum první registrace<input type="date" id="k-reg" /></label>
+    <label>Datum poslední STK (nechte prázdné, pokud ještě nebyla)<input type="date" id="k-last" /></label>
+    <label>Kraj, kde chcete jet na STK<select id="k-kraj"><option value="">Vyberu později</option>{kraje.map(([v, t]) => <option value={v}>{t}</option>)}</select></label>
+    <button type="submit" class="btn" id="k-go">Spočítat</button>
+  </form>
+  <div id="k-out" class="k-out" aria-live="polite" hidden></div>
+  <noscript><p>Kalkulačka potřebuje JavaScript. Lhůty jsou v tabulce níže.</p></noscript>
+
+  <h2>Lhůty, se kterými kalkulačka počítá</h2>
+  <div class="tabla"><table><thead><tr><th>Vozidlo</th><th>Lhůta</th></tr></thead><tbody>{DRUHY.map(([, t, l]) => <tr><td>{t}</td><td>{l}</td></tr>)}</tbody></table></div>
+  <p>Malé motocykly do 50 cm³ nebo s konstrukční rychlostí do 50 km/h vybavené pedály pravidelnou prohlídku nemají. Lhůty pro nákladní auta, autobusy, přívěsy a traktory najdete v <a href="/lhuty-stk/">přehledu lhůt STK</a>.</p>
+
+  <h2>Časté dotazy</h2>
+  {faq.map(f => <details class="faq"><summary>{f.q}</summary><div class="faq-body"><p>{f.a}</p></div></details>)}
+
+  <h2>Co dál</h2>
+  <div class="grid">
+    <a class="tarjeta" href="/stanice/" style="display:block"><h3><i class="fa-solid fa-clipboard-check"></i>Najít stanici</h3><p class="meta">Všechny stanice s nejbližšími alternativami a vzdáleností.</p></a>
+    <a class="tarjeta" href="/co-vzit-na-stk/" style="display:block"><h3><i class="fa-solid fa-list-check"></i>Co vzít s sebou</h3><p class="meta">Doklady a příprava vozidla.</p></a>
+    <a class="tarjeta" href="/jizda-bez-stk/" style="display:block"><h3><i class="fa-solid fa-triangle-exclamation"></i>Propadlá STK</h3><p class="meta">Co hrozí při jízdě bez platné prohlídky.</p></a>
+  </div>
+  <div class="fuente">Lhůty: <a href={ZAKON} rel="nofollow noopener">§ 40 zákona č. 56/2001 Sb.</a> (ve znění pozdějších předpisů, včetně zákona č. 130/2025 Sb.). Nezávislá kalkulačka, nenahrazuje údaje v registru vozidel. Revize {REVIZE}.</div>
+</main>
+<script is:inline src="/kalkulacka.js" defer></script>
+</Base>
+<style>
+.kalk{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;align-items:end;background:#f3f6f4;border-radius:14px;padding:16px;margin:18px 0}
+.kalk label{display:flex;flex-direction:column;gap:6px;font-weight:700;font-size:.9rem}
+.kalk select,.kalk input{font:inherit;font-weight:400;padding:10px 12px;border:1px solid #b6c4bc;border-radius:10px;background:#fff;min-height:44px}
+.k-out{background:#eef7f0;border-radius:14px;padding:6px 18px 14px;margin-bottom:10px}.k-out .big{font-size:1.9rem;font-weight:800;margin:.2em 0}
+.tabla{overflow-x:auto}.tabla table{width:100%;border-collapse:collapse;font-size:.93rem}.tabla th,.tabla td{text-align:left;padding:8px 10px;border-bottom:1px solid #e3e9e5}.tabla th{background:#f3f6f4;font-size:.78rem;text-transform:uppercase}
+</style>
