@@ -1,0 +1,34 @@
+[
+ {
+  "id": "9ce18017263bc5929a6c954a21afebc4",
+  "name": "prehledstk.com",
+  "type": "A",
+  "content": "23.88.34.35",
+  "proxiable": true,
+  "proxied": true,
+  "ttl": 1,
+  "settings": {},
+  "meta": {},
+  "comment": null,
+  "tags": [],
+  "created_on": "2026-07-17T02:15:05.940136Z",
+  "modified_on": "2026-07-17T02:15:05.940136Z"
+ },
+ {
+  "id": "06053817d65c32afaa611f4fc674f543",
+  "name": "www.prehledstk.com",
+  "type": "CNAME",
+  "content": "prehledstk.com",
+  "proxiable": true,
+  "proxied": true,
+  "ttl": 1,
+  "settings": {
+   "flatten_cname": false
+  },
+  "meta": {},
+  "comment": null,
+  "tags": [],
+  "created_on": "2026-07-17T02:15:17.624321Z",
+  "modified_on": "2026-07-17T02:15:17.624321Z"
+ }
+]
